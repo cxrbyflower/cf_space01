@@ -24,7 +24,17 @@ function createTables() {
       fileSize INTEGER NOT NULL,
       projectName TEXT NOT NULL,
       uploadDate TEXT NOT NULL,
-      uploadTime TEXT NOT NULL
+      uploadTime TEXT NOT NULL,
+      projectId TEXT,
+      customsNo TEXT,
+      customsDate TEXT,
+      commodityName TEXT,
+      quantity REAL,
+      unit TEXT,
+      unitPrice REAL,
+      amount REAL,
+      netWeight REAL,
+      remarks TEXT
     )
   `, (err) => {
     if (err) {
